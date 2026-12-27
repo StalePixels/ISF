@@ -1,0 +1,74 @@
+# up to the panel, from the high things, and onto its own pixels
+keys - 8
+set room 5 x 64 y 70 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys U 60
+keys RU 70
+keys LU 90
+keys U 40
+set room 6 x 190 y 60 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys U 60
+keys RU 70
+keys LU 90
+keys U 40
+set room 2 x 60 y 60 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys U 60
+keys RU 70
+keys LU 90
+keys U 40
+set room 12 x 150 y 57 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys U 60
+keys RU 70
+keys LU 90
+keys U 40
+set room 12 x 30 y 50 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys U 60
+keys RU 70
+keys LU 90
+keys U 40
+set room 29 x 120 y 60 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys U 60
+keys RU 70
+keys LU 90
+keys U 40
+set room 34 x 40 y 60 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys U 60
+keys RU 70
+keys LU 90
+keys U 40
+set room 4 x 140 y 67 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys U 60
+keys RU 70
+keys LU 90
+keys U 40
+set room 22 x 60 y 40 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys U 60
+keys RU 70
+keys LU 90
+keys U 40
+set room 16 x 60 y 45 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys U 60
+keys RU 70
+keys LU 90
+keys U 40
+set room 39 x 100 y 30 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys U 60
+keys RU 70
+keys LU 90
+keys U 40
+set room 7 x 150 y 20 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys U 60
+keys RU 70
+keys LU 90
+keys U 40

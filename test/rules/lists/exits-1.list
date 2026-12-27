@@ -1,0 +1,201 @@
+# every exit and edge, first half: left, right, up, and down through the holes
+keys - 8
+set room 1 x 10 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys L 20
+set room 1 x 234 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys R 20
+set room 1 x 100 y 100 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys U 60
+set room 2 x 10 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys L 20
+set room 2 x 234 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys R 20
+set room 3 x 10 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys L 20
+set room 3 x 234 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys R 20
+set room 4 x 10 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys L 20
+set room 4 x 234 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys R 20
+set room 4 x 100 y 100 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys U 60
+set room 5 x 10 y 160 energy 20 pockets 1 0 0 0 0
+keys - 8
+keys L 20
+set room 5 x 234 y 160 energy 20 pockets 1 0 0 0 0
+keys - 8
+keys R 20
+set room 5 x 128 y 158 energy 20 pockets 5 0 0 0 0
+keys - 22
+set room 5 x 132 y 158 energy 20 pockets 5 0 0 0 0
+keys - 22
+set room 5 x 136 y 158 energy 20 pockets 5 0 0 0 0
+keys - 22
+set room 5 x 140 y 158 energy 20 pockets 5 0 0 0 0
+keys - 22
+set room 6 x 10 y 160 energy 20 pockets 1 0 0 0 0
+keys - 8
+keys L 20
+set room 6 x 234 y 160 energy 20 pockets 1 0 0 0 0
+keys - 8
+keys R 20
+set room 7 x 10 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys L 20
+set room 7 x 234 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys R 20
+set room 7 x 100 y 100 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys U 60
+set room 8 x 10 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys L 20
+set room 8 x 234 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys R 20
+set room 8 x 100 y 100 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys U 60
+set room 8 x 176 y 158 energy 20 pockets 5 0 0 0 0
+keys - 22
+set room 8 x 180 y 158 energy 20 pockets 5 0 0 0 0
+keys - 22
+set room 8 x 184 y 158 energy 20 pockets 5 0 0 0 0
+keys - 22
+set room 8 x 188 y 158 energy 20 pockets 5 0 0 0 0
+keys - 22
+set room 9 x 10 y 160 energy 20 pockets 2 0 0 0 0
+keys - 8
+keys L 20
+set room 9 x 234 y 160 energy 20 pockets 2 0 0 0 0
+keys - 8
+keys R 20
+set room 9 x 88 y 158 energy 20 pockets 5 0 0 0 0
+keys - 22
+set room 9 x 92 y 158 energy 20 pockets 5 0 0 0 0
+keys - 22
+set room 9 x 96 y 158 energy 20 pockets 5 0 0 0 0
+keys - 22
+set room 9 x 100 y 158 energy 20 pockets 5 0 0 0 0
+keys - 22
+set room 10 x 10 y 160 energy 20 pockets 2 0 0 0 0
+keys - 8
+keys L 20
+set room 10 x 234 y 160 energy 20 pockets 2 0 0 0 0
+keys - 8
+keys R 20
+set room 10 x 100 y 100 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys U 60
+set room 11 x 10 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys L 20
+set room 11 x 234 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys R 20
+set room 11 x 168 y 158 energy 20 pockets 5 0 0 0 0
+keys - 22
+set room 11 x 172 y 158 energy 20 pockets 5 0 0 0 0
+keys - 22
+set room 11 x 176 y 158 energy 20 pockets 5 0 0 0 0
+keys - 22
+set room 11 x 180 y 158 energy 20 pockets 5 0 0 0 0
+keys - 22
+set room 12 x 10 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys L 20
+set room 12 x 234 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys R 20
+set room 13 x 10 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys L 20
+set room 13 x 234 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys R 20
+set room 14 x 10 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys L 20
+set room 14 x 234 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys R 20
+set room 15 x 10 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys L 20
+set room 15 x 234 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys R 20
+set room 16 x 10 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys L 20
+set room 16 x 234 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys R 20
+set room 17 x 10 y 160 energy 20 pockets 3 0 0 0 0
+keys - 8
+keys L 20
+set room 17 x 234 y 160 energy 20 pockets 3 0 0 0 0
+keys - 8
+keys R 20
+set room 18 x 10 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys L 20
+set room 18 x 234 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys R 20
+set room 18 x 120 y 158 energy 20 pockets 5 0 0 0 0
+keys - 22
+set room 18 x 124 y 158 energy 20 pockets 5 0 0 0 0
+keys - 22
+set room 18 x 128 y 158 energy 20 pockets 5 0 0 0 0
+keys - 22
+set room 18 x 132 y 158 energy 20 pockets 5 0 0 0 0
+keys - 22
+set room 19 x 10 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys L 20
+set room 19 x 234 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys R 20
+set room 19 x 120 y 158 energy 20 pockets 5 0 0 0 0
+keys - 22
+set room 19 x 124 y 158 energy 20 pockets 5 0 0 0 0
+keys - 22
+set room 19 x 128 y 158 energy 20 pockets 5 0 0 0 0
+keys - 22
+set room 19 x 132 y 158 energy 20 pockets 5 0 0 0 0
+keys - 22
+set room 20 x 10 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys L 20
+set room 20 x 234 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys R 20
+set room 20 x 120 y 158 energy 20 pockets 5 0 0 0 0
+keys - 22
+set room 20 x 124 y 158 energy 20 pockets 5 0 0 0 0
+keys - 22
+set room 20 x 128 y 158 energy 20 pockets 5 0 0 0 0
+keys - 22
+set room 20 x 132 y 158 energy 20 pockets 5 0 0 0 0
+keys - 22
+set room 21 x 10 y 160 energy 20 pockets 4 0 0 0 0
+keys - 8
+keys L 20
+set room 21 x 234 y 160 energy 20 pockets 4 0 0 0 0
+keys - 8
+keys R 20
+set room 21 x 120 y 158 energy 20 pockets 5 0 0 0 0
+keys - 22

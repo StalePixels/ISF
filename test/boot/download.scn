@@ -1,0 +1,8 @@
+# The first start: the original is not on the card, and the NEX downloads it
+# through the WiFi module. The snapshot shows the game's loading screen when the
+# file came and is right. It uses the network and the server in game.cfg.
+put $ISF/build/release/ISF.nex /isf/ISF.nex
+autostart .cd "/isf"
+autostart .nexload ISF.nex
+seconds 45
+snap 12 20 30 44

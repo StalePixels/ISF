@@ -1,0 +1,74 @@
+# each lock, without its object and with it
+keys - 8
+set room 5 x 10 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys L 16
+set room 5 x 10 y 160 energy 20 pockets 0 1 0 0 0
+keys - 8
+keys L 20
+set room 6 x 234 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys R 16
+set room 6 x 234 y 160 energy 20 pockets 0 1 0 0 0
+keys - 8
+keys R 20
+set room 9 x 234 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys R 16
+set room 9 x 234 y 160 energy 20 pockets 0 2 0 0 0
+keys - 8
+keys R 20
+set room 10 x 10 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys L 16
+set room 10 x 10 y 160 energy 20 pockets 0 2 0 0 0
+keys - 8
+keys L 20
+set room 17 x 234 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys R 16
+set room 17 x 234 y 160 energy 20 pockets 0 3 0 0 0
+keys - 8
+keys R 20
+set room 21 x 10 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys L 16
+set room 21 x 10 y 160 energy 20 pockets 0 4 0 0 0
+keys - 8
+keys L 20
+set room 22 x 234 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys R 16
+set room 22 x 234 y 160 energy 20 pockets 0 4 0 0 0
+keys - 8
+keys R 20
+set room 28 x 234 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys R 16
+set room 28 x 234 y 160 energy 20 pockets 0 6 0 0 0
+keys - 8
+keys R 20
+set room 29 x 10 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys L 16
+set room 29 x 10 y 160 energy 20 pockets 0 6 0 0 0
+keys - 8
+keys L 20
+set room 30 x 10 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys L 16
+set room 30 x 10 y 160 energy 20 pockets 0 3 0 0 0
+keys - 8
+keys L 20
+set room 34 x 234 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys R 16
+set room 34 x 234 y 160 energy 20 pockets 0 8 0 0 0
+keys - 8
+keys R 20
+set room 42 x 10 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys L 16
+set room 42 x 10 y 160 energy 20 pockets 0 11 0 0 0
+keys - 8
+keys L 20

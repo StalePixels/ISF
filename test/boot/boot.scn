@@ -1,0 +1,9 @@
+# The start-up: the NEX finds the original beside it and shows the loading
+# screen, which stays until a key is down.
+put $ISF/build/release/ISF.nex /isf/ISF.nex
+put $ISF/original/ISF.TAP /isf/ISF.TAP
+autostart .cd "/isf"
+autostart .nexload ISF.nex
+no-network
+seconds 20
+snap 19

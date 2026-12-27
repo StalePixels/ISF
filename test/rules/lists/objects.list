@@ -1,0 +1,534 @@
+# each object: examine, pick up, both again when it is gone, and drop it
+keys - 8
+set room 1 x 120 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window U1 F
+keys - 9
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D26 F
+drop 1
+keys - 9
+keys R 3
+set room 2 x 72 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window U1 F
+keys - 9
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D26 F
+drop 1
+keys - 9
+keys R 3
+set room 2 x 192 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D26 F
+drop 1
+keys - 9
+keys R 3
+set room 3 x 32 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window U1 F
+keys - 9
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D26 F
+drop 1
+keys - 9
+keys R 3
+set room 6 x 112 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window U1 F
+keys - 9
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D26 F
+drop 1
+keys - 9
+keys R 3
+set room 8 x 5 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window U1 F
+keys - 9
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D26 F
+drop 1
+keys - 9
+keys R 3
+set room 8 x 168 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D26 F
+drop 1
+keys - 9
+keys R 3
+set room 10 x 80 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window U1 F
+keys - 9
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D26 F
+drop 1
+keys - 9
+keys R 3
+set room 11 x 72 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window U1 F
+keys - 9
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D26 F
+drop 1
+keys - 9
+keys R 3
+set room 11 x 192 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D26 F
+drop 1
+keys - 9
+keys R 3
+set room 12 x 88 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window U1 F
+keys - 9
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D26 F
+drop 1
+keys - 9
+keys R 3
+set room 14 x 72 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window U1 F
+keys - 9
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D26 F
+drop 1
+keys - 9
+keys R 3
+set room 15 x 184 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window U1 F
+keys - 9
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D26 F
+drop 1
+keys - 9
+keys R 3
+set room 19 x 8 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window U1 F
+keys - 9
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D26 F
+drop 1
+keys - 9
+keys R 3
+set room 24 x 48 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window U1 F
+keys - 9
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D26 F
+drop 1
+keys - 9
+keys R 3
+set room 24 x 152 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D26 F
+drop 1
+keys - 9
+keys R 3
+set room 25 x 176 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window U1 F
+keys - 9
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D26 F
+drop 1
+keys - 9
+keys R 3
+set room 26 x 152 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window U1 F
+keys - 9
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D26 F
+drop 1
+keys - 9
+keys R 3
+set room 29 x 160 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window U1 F
+keys - 9
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D26 F
+drop 1
+keys - 9
+keys R 3
+set room 31 x 112 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window U1 F
+keys - 9
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D26 F
+drop 1
+keys - 9
+keys R 3
+set room 33 x 200 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window U1 F
+keys - 9
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D26 F
+drop 1
+keys - 9
+keys R 3
+set room 35 x 192 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window U1 F
+keys - 9
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D26 F
+drop 1
+keys - 9
+keys R 3
+set room 37 x 72 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window U1 F
+keys - 9
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D26 F
+drop 1
+keys - 9
+keys R 3
+set room 38 x 184 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window U1 F
+keys - 9
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D26 F
+drop 1
+keys - 9
+keys R 3
+set room 39 x 8 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window U1 F
+keys - 9
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D26 F
+drop 1
+keys - 9
+keys R 3
+set room 39 x 208 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D26 F
+drop 1
+keys - 9
+keys R 3
+set room 40 x 152 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window U1 F
+keys - 9
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D26 F
+drop 1
+keys - 9
+keys R 3
+set room 42 x 160 y 160 energy 20 pockets 0 0 0 0 0
+keys - 8
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window U1 F
+keys - 9
+keys F 1
+window D10 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D26 F
+drop 1
+keys - 9
+keys R 3

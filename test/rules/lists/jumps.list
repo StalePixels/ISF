@@ -1,0 +1,37 @@
+# jumps in each direction from the floor, onto things and off them
+keys - 6
+set room 1 x 60 y 160 energy 20 pockets 0 0 0 0 0
+keys RU 60
+keys - 5
+keys LU 60
+keys U 30
+keys L 40
+keys R 40
+set room 3 x 40 y 160 energy 20 pockets 0 0 0 0 0
+keys RU 60
+keys - 5
+keys LU 60
+keys U 30
+keys L 40
+keys R 40
+set room 9 x 30 y 160 energy 20 pockets 0 0 0 0 0
+keys RU 60
+keys - 5
+keys LU 60
+keys U 30
+keys L 40
+keys R 40
+set room 29 x 40 y 160 energy 20 pockets 0 0 0 0 0
+keys RU 60
+keys - 5
+keys LU 60
+keys U 30
+keys L 40
+keys R 40
+set room 38 x 60 y 160 energy 20 pockets 0 0 0 0 0
+keys RU 60
+keys - 5
+keys LU 60
+keys U 30
+keys L 40
+keys R 40

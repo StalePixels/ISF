@@ -1,0 +1,11 @@
+# room 1: walk, jumps, the exits left and right
+keys - 40
+keys R 60
+keys - 10
+keys RU 80
+keys L 30
+keys U 60
+keys LU 50
+keys R 200
+keys RU 100
+keys R 100

@@ -1,0 +1,58 @@
+# full pockets, far from an object, a list with gaps, a drop with nothing, a full room, the cursor up and down
+keys - 8
+set room 1 x 120 y 160 energy 20 pockets 2 9 10 11 12
+keys - 8
+keys F 1
+window F
+keys - 9
+keys L 3
+set room 1 x 40 y 160 energy 20 pockets 2 9 10 11 12
+keys - 8
+keys F 1
+window F
+keys - 9
+keys F 1
+window D10 F
+keys - 9
+set room 24 x 100 y 160 energy 20 pockets 0 0 7 0 8
+keys - 8
+keys F 1
+window D26 F
+drop f
+keys - 9
+keys F 1
+window D26 F
+drop 2
+keys - 9
+keys F 1
+window D26 F
+drop 1
+keys - 9
+keys F 1
+window D26 F
+keys - 9
+set room 24 x 150 y 160 energy 20 pockets 2 9 10 11 12
+keys - 8
+keys F 1
+window D26 F
+drop 1
+keys - 9
+keys F 1
+window D26 F
+drop 1
+keys - 9
+keys F 1
+window D26 F
+keys - 9
+keys F 1
+window F
+keys - 9
+keys F 1
+window D5 U3 D14 U20 D40 U5 F
+keys - 9
+set room 33 x 40 y 160 energy 20 pockets 2 9 10 11 12
+keys - 8
+keys F 1
+window D26 F
+drop 5
+keys - 9
